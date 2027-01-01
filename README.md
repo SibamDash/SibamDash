@@ -1,22 +1,30 @@
-# 💫 About Me:
-🔭 I’m currently working on a budget management Android app focused on tracking expenses and cash flow<br>👯 I’m looking to collaborate on Android apps, fintech projects, and backend-integrated mobile applications<br>🤝 I’m looking for help with backend architecture, API design, database structuring, and multi-device sync (Firebase/APIs)  <br>🌱 I’m currently learning Java backend development, system design fundamentals, and Android (Jetpack, MVVM)  <br>💬 Ask me about Advance Java, Android development and building real-world projects  <br>⚡ I focus more on building real projects across frontend and backend rather than just following tutorials  
+# Sibam Dash
 
+**Java backend developer** · B.Tech in Computer Science, GIET University ’27 · India
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sibam_dash_)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SibamDash)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sibamdash1@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://sibamdash.github.io/)
+I build Spring Boot APIs and the web apps that use them. I’m especially interested in how a service decides what a user can access and how it keeps one organization’s data separate from another’s.
 
+**Open to Java backend and SDE-1 roles** &nbsp; [LinkedIn](https://linkedin.com/in/SibamDash) · [Email](mailto:sibamdash1@gmail.com) · [Portfolio](https://sibamdash.github.io/)
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SibamDash&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SibamDash&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SibamDash&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected projects
+
+### [Enterprise IAM](https://github.com/SibamDash/Enterprise_IAM) · Identity and access management
+
+I used Hibernate filters to scope database queries to the current organization. Spring Security handles authentication and permissions, while Redis tracks sessions and revoked tokens.
+
+[Backend](https://github.com/SibamDash/Enterprise_IAM/tree/main/backend) · [End-to-end tests](https://github.com/SibamDash/Enterprise_IAM/tree/main/e2e) · [Engineering notes](https://github.com/SibamDash/Enterprise_IAM/tree/main/PROJECT-ENGINEERING-LOG)
+
+### [Job Hunt OS](https://github.com/SibamDash/Job-Hunt-Os) · Application and interview tracker
+
+I moved a JavaFX desktop tracker to a Spring Boot API and a React frontend. Job seekers can track interviews, schedule follow-ups and compare which application sources lead to offers.
+
+I used Flyway to version the PostgreSQL schema and Redis to rate-limit API requests.
+
+### [MadMoney](https://github.com/SibamDash/MadMoney) · Personal finance for Android
+
+I built a budgeting app in Java to record transactions and see how spending changes over time.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SibamDash&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Backend** &nbsp; Java 21 · Spring Boot · Spring Security · JPA / Hibernate · PostgreSQL · Redis  
+**Web & tooling** &nbsp; React · TypeScript · Docker · Maven · GitHub Actions · Playwright
