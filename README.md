@@ -10,27 +10,52 @@ I build **Java and Spring Boot APIs** and the web apps that use them. One questi
 <br clear="right" />
 <img src="./line.gif" width="100%" alt="" />
 
-## Selected projects
+<a href="https://github.com/SibamDash/Enterprise_IAM"><img src="./identity.svg" width="100%" alt="Enterprise IAM · Multi-tenant access control — open repository" /></a>
 
-### [Enterprise IAM](https://github.com/SibamDash/Enterprise_IAM) · Identity and access management
+<details>
+<summary><b>How tenant isolation works</b></summary>
 
-I used Hibernate filters to scope database queries to the current organization. Spring Security handles authentication and permissions, while Redis tracks sessions and revoked tokens.
+I used Hibernate filters to scope database queries to the current organization. Spring Security handles authentication and permissions. Redis tracks sessions and revoked tokens.
 
-[Backend code](https://github.com/SibamDash/Enterprise_IAM/tree/main/backend) &nbsp; · &nbsp; [End-to-end tests](https://github.com/SibamDash/Enterprise_IAM/tree/main/e2e) &nbsp; · &nbsp; [Engineering notes](https://github.com/SibamDash/Enterprise_IAM/tree/main/PROJECT-ENGINEERING-LOG)
+[Backend](https://github.com/SibamDash/Enterprise_IAM/tree/main/backend) · [End-to-end tests](https://github.com/SibamDash/Enterprise_IAM/tree/main/e2e) · [Engineering notes](https://github.com/SibamDash/Enterprise_IAM/tree/main/PROJECT-ENGINEERING-LOG)
 
-### [Job Hunt OS](https://github.com/SibamDash/Job-Hunt-Os) · Application and interview tracker
+</details>
 
-I moved a JavaFX desktop tracker to a Spring Boot API and a React frontend. Job seekers can schedule follow-ups and see which application sources lead to offers. I used Flyway to version the PostgreSQL schema and Redis to rate-limit requests.
+<a href="https://github.com/SibamDash/Job-Hunt-Os"><img src="./hunt.svg" width="100%" alt="Job Hunt OS · Job application tracker — open repository" /></a>
 
-[API source](https://github.com/SibamDash/Job-Hunt-Os/tree/main/src) &nbsp; · &nbsp; [React client](https://github.com/SibamDash/Job-Hunt-Os/tree/main/frontend) &nbsp; · &nbsp; [Original JavaFX app](https://github.com/SibamDash/Job-Hunt-Os/tree/main/legacy_javafx)
+<details>
+<summary><b>From JavaFX to a Spring Boot API</b></summary>
 
-### [MadMoney](https://github.com/SibamDash/MadMoney) · Offline Android budgeting
+I moved a desktop job tracker to a Spring Boot API and a React frontend. I used Flyway for PostgreSQL schema changes and Redis to rate-limit requests.
 
-I built MadMoney to track expenses, loans and receipts without an account. It stores records in SQLite on the device and lets users export and restore their data as JSON.
+[API source](https://github.com/SibamDash/Job-Hunt-Os/tree/main/src) · [React client](https://github.com/SibamDash/Job-Hunt-Os/tree/main/frontend) · [JavaFX version](https://github.com/SibamDash/Job-Hunt-Os/tree/main/legacy_javafx)
 
-## Tools I use
+</details>
+
+<a href="https://github.com/SibamDash/MadMoney"><img src="./budget.svg" width="100%" alt="MadMoney · Offline Android budget tracker — open repository" /></a>
+
+<details>
+<summary><b>How the app works offline</b></summary>
+
+MadMoney stores transactions, loans and receipt details in SQLite on the device. Users can back up their records as JSON and restore them without signing in.
+
+</details>
+
+<a href="https://github.com/SibamDash/DayLeaf"><img src="./journal.svg" width="100%" alt="DayLeaf · Interactive digital diary — open repository" /></a>
+
+<details>
+<summary><b>Inside the page-turn interaction</b></summary>
+
+I paired a curling page with procedurally generated paper sounds. Handwriting fonts and on-device suggestions let users personalize the writing experience.
+
+</details>
+
+<details>
+<summary><b>My development toolkit</b></summary>
 
 **Backend** &nbsp; Java 21 · Spring Boot · Spring Security · JPA / Hibernate  
 **Data** &nbsp; PostgreSQL · Redis · Flyway · SQLite  
 **Web** &nbsp; React · TypeScript  
 **Build & test** &nbsp; Maven · Docker · GitHub Actions · Playwright
+
+</details>
