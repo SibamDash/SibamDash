@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 196" width="920" height="196">
+<title>DayLeaf — Digital diary with page curls and sound</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#102947"/><stop offset="1" stop-color="#091628"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#f5adc6" stop-opacity=".19"/><stop offset="1" stop-color="#f5adc6" stop-opacity="0"/></radialGradient></defs>
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes lift{50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){.arc{animation:turn 16s linear infinite}.float{animation:lift 3s ease-in-out infinite}}
+text{font-family:Arial,sans-serif}
+</style>
+<rect x="1" y="1" width="918" height="194" rx="22" fill="url(#bg)" stroke="#284765" stroke-width="2"/>
+<g transform="translate(104 98)" stroke="#f5adc6" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle r="96" fill="url(#glow)" stroke="none"/>
+<circle r="78" stroke-width="1" opacity=".24"/>
+<circle class="arc" r="78" stroke-width="3" stroke-dasharray="58 187"/>
+<path d="M0-33Q-23-48-54-39V36Q-22 26 0 42Q22 26 54 36V-39Q23-48 0-33V42"/><path d="M-40-18l25 4m-25 12 25 4m-25 12 25 4"/><g class="float"><path d="M14 16l3-14 34-40 11 10-34 40Z" fill="#102039"/></g></g>
+<text x="214" y="62" font-size="40" font-weight="bold" fill="#f3f9ff">DayLeaf</text>
+<text x="215" y="105" font-size="25" fill="#d7e5f6">Digital diary with page curls and sound</text>
+<text x="215" y="151" font-size="22" font-weight="bold" fill="#f5adc6">JavaScript   /   Local-first   /   No dependencies</text>
+<rect x="768" y="72" width="125" height="52" rx="26" fill="#f5adc6"/>
+<text x="790" y="106" font-size="22" font-weight="bold" fill="#08192d">Code</text>
+<path d="M854 105l14-14m-13 0h13v13" stroke="#08192d" fill="none" stroke-width="3" stroke-linecap="round"/>
+</svg>

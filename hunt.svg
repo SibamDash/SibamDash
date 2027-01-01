@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 196" width="920" height="196">
+<title>Job Hunt OS — Applications, interviews and follow-ups</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#102947"/><stop offset="1" stop-color="#091628"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#88c6ff" stop-opacity=".19"/><stop offset="1" stop-color="#88c6ff" stop-opacity="0"/></radialGradient></defs>
+<style>
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes lift{50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:no-preference){.arc{animation:turn 16s linear infinite}.float{animation:lift 3s ease-in-out infinite}}
+text{font-family:Arial,sans-serif}
+</style>
+<rect x="1" y="1" width="918" height="194" rx="22" fill="url(#bg)" stroke="#284765" stroke-width="2"/>
+<g transform="translate(104 98)" stroke="#88c6ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle r="96" fill="url(#glow)" stroke="none"/>
+<circle r="78" stroke-width="1" opacity=".24"/>
+<circle class="arc" r="78" stroke-width="3" stroke-dasharray="58 187"/>
+<rect x="-55" y="-43" width="110" height="86" rx="9"/><path d="M-55-20H55M-39-31h5m10 0h5"/><g class="float"><path d="M-37 22l24-23 20 14 28-25M20-12h15V3"/></g></g>
+<text x="214" y="62" font-size="40" font-weight="bold" fill="#f3f9ff">Job Hunt OS</text>
+<text x="215" y="105" font-size="25" fill="#d7e5f6">Applications, interviews and follow-ups</text>
+<text x="215" y="151" font-size="22" font-weight="bold" fill="#88c6ff">Spring Boot   /   PostgreSQL   /   React</text>
+<rect x="768" y="72" width="125" height="52" rx="26" fill="#88c6ff"/>
+<text x="790" y="106" font-size="22" font-weight="bold" fill="#08192d">Code</text>
+<path d="M854 105l14-14m-13 0h13v13" stroke="#08192d" fill="none" stroke-width="3" stroke-linecap="round"/>
+</svg>
